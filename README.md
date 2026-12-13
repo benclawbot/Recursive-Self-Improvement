@@ -1,5 +1,8 @@
 # Recursive Self Improvement
 
+![Recursive Self-Improvement · Project House](assets/project-house-hero.svg)
+
+
 An autonomous, *self-improving* agent loop. Built so an AI agent (Hermes /
 MiniMax-M3) can propose changes to its own skills, memory, and judging
 rubric — get an independent second-opinion from a different model

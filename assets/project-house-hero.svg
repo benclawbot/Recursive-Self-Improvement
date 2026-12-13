@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="414" viewBox="0 0 1200 414" role="img" aria-labelledby="title">
+<title id="title">Recursive Self-Improvement · @benclawbot</title>
+<defs><clipPath id="scene"><path d="M730 49H1200V414H730Z"/></clipPath></defs>
+<rect width="1200" height="414" fill="#111729"/>
+<path d="M0 0H1200V8H0Z" fill="#6679ff"/><path d="M68 68H1131 M68 388H1131" stroke="#a8c4ff" stroke-opacity=".45"/>
+<text x="70" y="50" fill="#a8c4ff" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1.8">PROJECT HOUSE / AGENT INFRASTRUCTURE, MEMORY &amp; AUTOMATION</text>
+<text x="1131" y="50" text-anchor="end" fill="#f1f4ff" font-family="monospace" font-size="15">@BENCLAWBOT</text>
+<g clip-path="url(#scene)"><path d="M742 65H1150 M742 365H1150 M740 65V365 M1090 65V365" fill="none" stroke="#a8c4ff" opacity=".27"/><path d="M781 317V103h28V317" fill="#a8c4ff" fill-opacity="0.12" stroke="#6679ff" stroke-width="2"/><path d="M830 317V138h28V317" fill="#a8c4ff" fill-opacity="0.2" stroke="#6679ff" stroke-width="2"/><path d="M879 317V173h28V317" fill="#a8c4ff" fill-opacity="0.28" stroke="#6679ff" stroke-width="2"/><path d="M928 317V103h28V317" fill="#a8c4ff" fill-opacity="0.36" stroke="#6679ff" stroke-width="2"/><path d="M977 317V138h28V317" fill="#a8c4ff" fill-opacity="0.44" stroke="#6679ff" stroke-width="2"/><path d="M1026 317V173h28V317" fill="#a8c4ff" fill-opacity="0.52" stroke="#6679ff" stroke-width="2"/><path d="M1075 317V103h28V317" fill="#a8c4ff" fill-opacity="0.6" stroke="#6679ff" stroke-width="2"/><path d="M756 319H1143M785 181H1121" stroke="#a8c4ff" stroke-width="2.2"/><circle cx="1011" cy="181" r="13" fill="#a8c4ff"/></g>
+<text fill="#f1f4ff" font-family="DejaVu Sans, Helvetica, sans-serif" font-weight="bold" font-size="71" letter-spacing="-3"><tspan x="68" y="174">Recursive</tspan><tspan x="68" y="244">Self-Improvement</tspan></text>
+<text fill="#f1f4ff" fill-opacity=".92" font-family="DejaVu Sans, Helvetica, sans-serif" font-size="23" letter-spacing="-.25"><tspan x="70" y="323">Human-reviewed agent improvement loop driven by</tspan><tspan x="70" y="357">proposals and independent evaluation.</tspan></text>
+</svg>
