@@ -1,6 +1,6 @@
 # Recursive Self Improvement
 
-![Recursive Self-Improvement · Project House](assets/project-house-hero.svg)
+![Recursive Self-Improvement · Project House](assets/project-house-hero.webp)
 
 
 An autonomous, *self-improving* agent loop. Built so an AI agent (Hermes /
